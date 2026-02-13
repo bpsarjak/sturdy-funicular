@@ -1,0 +1,15 @@
+#Python weight convertor
+
+weight=float(input("Enter your weight:))
+unit=input("Kilograms or Pounds ? ( K/L ):")
+
+if unit="K":
+   weight=weight*2.2
+   unit="Kgs"
+   print=(f" Your weight is:{round(weight,1)} {unit}")
+elif unit="L":
+   weight=weight/2.2
+   unit="Lbs"
+   print=(f" Your weight is:{round(weight,1)} {unit}")
+else:
+   print("Enter a valid unit")
